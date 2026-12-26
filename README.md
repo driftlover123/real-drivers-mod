@@ -1,17 +1,23 @@
 # Real Driver's Mod
 
-A free car mod for Title, game build 1.0.2.1: enhanced driving physics, a manual gearbox with clutch, steering wheel support with force feedback, and a drift camera. It suits normal driving as well as drifting. You tune everything in one menu while you drive.
+A car mod for the Title game, build 1.0.2.1 made to enhance the existing driving physics (Vanilla plus).
+
+The game's original car handlings stay as they are. This game mainly improves how tires, steering and pedals behave. A more controlable car, get rid of the feeling of "input lag", control drifts a lot easier and unleash the full potential of the new generation of physics.
+
+It as well comes with a manual gearbox with clutch, steering wheel support with force feedback, and a drift camera. Plenty of deep-detailed adjustment options in the menu to fit your personal style.
+
+Steering Wheel gets it's own handling model to make the car feel more under control while still staying very near to vanilla.
 
 **[Download the latest version](../../releases/latest)** and take the file named `RealDriversMod-x.y.z.zip`. The "Source code" files that GitHub adds to each release do not contain the mod.
 
 ## Features
 
 - Real Driver's Physics with adjustable grip, steering lock, caster and yaw correction
-- FWD, RWD or AWD, remembered for each car
+- Change drivetrains to FWD, RWD or AWD
 - Manual transmission with clutch, clutch kick, neutral and reverse
 - Tachometer with gear, RPM and speed in km/h or mph
 - Steering wheels, pedals, shifters and handbrakes, with force feedback, numbered devices and buttons for turn signals, roof, repair and more
-- Drift chase camera and first person drift look
+- Drift chase camera and dynamic first person look
 - Ride height, track width, wheel width, wheel spacers and camber, where the car has such parts
 - Tire squeal volume, tire marks and steering wheel animation
 
