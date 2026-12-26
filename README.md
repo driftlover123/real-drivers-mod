@@ -20,6 +20,7 @@ Steering Wheel gets it's own handling model to make the car feel more under cont
 - Drift chase camera and dynamic first person look
 - Ride height, track width, wheel width, wheel spacers and camber, where the car has such parts
 - Tire squeal volume, tire marks and steering wheel animation
+- Multiple Input Devices recognized, switch between Controller/Keyboard or Wheel mid-play. Auto detects your last device and turns the other one off.
 
 ## Requirements
 
