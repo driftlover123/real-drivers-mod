@@ -1,5 +1,7 @@
 # Real Driver's Mod
 
+![Real Driver's Mod](banner.png)
+
 A car mod for the Title game, build 1.0.2.1 made to enhance the existing driving physics (Vanilla plus).
 
 The game's original car handlings stay as they are. This mod mainly improves how tires, steering and pedals behave. A more controlable car, get rid of the feeling of "input lag", control drifts a lot easier and unleash the full potential of the new generation of physics.
