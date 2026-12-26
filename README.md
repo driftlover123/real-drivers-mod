@@ -2,7 +2,7 @@
 
 A car mod for the Title game, build 1.0.2.1 made to enhance the existing driving physics (Vanilla plus).
 
-The game's original car handlings stay as they are. This game mainly improves how tires, steering and pedals behave. A more controlable car, get rid of the feeling of "input lag", control drifts a lot easier and unleash the full potential of the new generation of physics.
+The game's original car handlings stay as they are. This mod mainly improves how tires, steering and pedals behave. A more controlable car, get rid of the feeling of "input lag", control drifts a lot easier and unleash the full potential of the new generation of physics.
 
 It as well comes with a manual gearbox with clutch, steering wheel support with force feedback, and a drift camera. Plenty of deep-detailed adjustment options in the menu to fit your personal style.
 
