@@ -33,8 +33,8 @@ Steering Wheel gets it's own handling model to make the car feel more under cont
 
 | Launcher | Status |
 |---|---|
-| Vodka | Tested with 0.23.2 |
-| VIctory Bogdy | An earlier test version worked, 0.23.2 is not tested yet |
+| Vodka | Tested with all versions |
+| VIctory Bogdy | An earlier test version worked |
 | Other launchers with ViceHook 0.12 or newer | Should load, not tested |
 
 A launcher without ViceHook cannot load the mod. In recent versions of darner, controller buttons used by the mod may also trigger actions in the game.
