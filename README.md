@@ -4,11 +4,11 @@
 
 Made for Real Car Enthusiasts to enhance the existing driving physics (Vanilla plus) in the Title game, build 1.0.2.1.
 
-The game's original car handlings stay as they are. This mod mainly improves how tires, steering and pedals behave. A more controlable car, get rid of the feeling of "input lag", control drifts a lot easier and unleash the real potential of the new generation of physics.
+The game's original car handlings stay as they are. This mod mainly improves how tires, steering and pedals behave. A more controllable car, get rid of the feeling of "input lag", control drifts a lot easier and unleash the real potential of the new generation of physics.
 
 It as well comes with a manual gearbox with clutch, steering wheel support with force feedback, and a drift camera. Plenty of deep-detailed adjustment options in the menu to fit your personal style. In other words everything a Real Driver is missing in the Vanilla game.
 
-Steering Wheel gets it's own handling model to make the car feel more under control while still staying very near to vanilla.
+Steering Wheel gets its own handling model to make the car feel more under control while still staying very near to vanilla.
 
 **[Download the latest version](../../releases/latest)** and take the file named `RealDriversMod-x.y.z.zip`. The "Source code" files that GitHub adds to each release do not contain the mod.
 
@@ -63,15 +63,19 @@ No Home key and no Kerosene? Start the game once, close it, open `RealDriversMod
 
 You can change these in the menu under Keybindings. Wheels, pedals, shifters and handbrakes are assigned under FFB Wheel Settings, Wheel Bindings. A panel there lists your connected devices with their numbers. Start force feedback at 20% and hold the wheel. Keep your thumbs out of the spokes.
 
-## Changing the gears
+## Important note for Gear-Driven FFB Wheel Users (i.e. Logitech Wheels)
 
-1. Get into a car, open the menu and go to **Car Specific Setup > Drivetrain**.
-2. **Final Drive** changes all gears together. Higher values pull harder, lower values make the gears longer.
-3. **Gear Ratios** lists every gear of the car. Select one and hold Left or Right to change it.
-4. Watch the chart beside the menu. Gray is the original gear, orange is the selected gear, and the small diamond is your car right now. The speeds are calculated at maximum RPM without air drag.
-5. Press **R** to go back to the original value of the selected row.
+The Game's Car Physics react far too fast for Gear-Driven Wheels. They can't hold up with the yaw movements, especially on Sliding and Drifting Movements.
+To get a better experience on Gear-Driven Wheels start with following settings and adjust them for your personal feeling:
 
-`README.txt` in the zip explains every setting.
+In Steering and Stability:
+- Steereing Prediction ~ 30ms
+- Yaw Brake ~ 50-100%
+- Yaw Speed Limit ~ 45°/s
+- Wheel Yaw Interia ~ 50%
+
+If it's still not good, try putting the Base Grip down in Main Settings.
+And if none of them helps, it's probably time for you to change to a belt-driven or direct drive Wheel.
 
 ## Updating
 
