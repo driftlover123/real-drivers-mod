@@ -2,6 +2,45 @@
 
 Newest version first.
 
+## 0.30.1
+
+- While you use the phone and cannot shift by hand, the automatic drives. The manual gear returns when the phone is closed
+
+## 0.30.0
+
+- Fixed: the Drift Chase Cam could stay on screen during cutscenes
+- Using the phone or taking a call in a vehicle no longer switches off the physics and the manual gear, also with controller and keyboard
+
+## 0.29.1
+
+- Fixed: Drivetrain Layout, Final Drive and Gear Ratios of a car could be missing after a reload. Lost values come back when you enter the car
+
+## 0.29.0
+
+- New Gear Ratios in Car Specific Setup, Drivetrain: change every gear on its own, with a chart of the speed of each gear. Saved for each car
+- Car Specific Setup now has two pages: Drivetrain, and Wheels and Suspension
+
+## 0.28.0
+
+- New Vehicles setting for the Drift Chase Cam. Cars Only is the default, motorcycles keep the camera of the game
+- Fixed: a phone call or using the phone while driving switched off the steering wheel and its force feedback
+
+## 0.27.1
+
+- Fixed: the mod could stay active in the tuning shop with a motorcycle, so the menu buttons switched between manual and automatic
+
+## 0.27.0
+
+- New Final Drive in Car Specific Setup: change the ratio of the differential, from 50 to 200%. Saved for each car
+- Fixed: motorcycles could not be pushed back with the brake while shifting manually
+
+## 0.26.4
+
+- New Test Force in Force Feedback: pushes your wheel gently to both sides and says whether the motor works, without driving
+- New Force Method: three ways to send the force to the wheel driver. Test Force finds the right one by itself
+- The device panel also shows on the Force Feedback page and says what is missing until the wheel pulls
+- Gas, brake and handbrake of the wheel are also reported to the controls of the game, so more sound mods can react to them
+
 ## 0.26.2
 
 - New in Force Feedback: Road Vibration for road, curbs and hits, and Sound Vibration for loud sounds like exhaust and tires. The controller vibration of the game plays on the steering wheel. The controller stays quiet while the wheel drives
