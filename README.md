@@ -2,11 +2,11 @@
 
 ![Real Driver's Mod](banner.png)
 
-A car mod for the Title game, build 1.0.2.1 made to enhance the existing driving physics (Vanilla plus).
+Made for Real Car Enthusiasts to enhance the existing driving physics (Vanilla plus) in the Title game, build 1.0.2.1.
 
-The game's original car handlings stay as they are. This mod mainly improves how tires, steering and pedals behave. A more controlable car, get rid of the feeling of "input lag", control drifts a lot easier and unleash the full potential of the new generation of physics.
+The game's original car handlings stay as they are. This mod mainly improves how tires, steering and pedals behave. A more controlable car, get rid of the feeling of "input lag", control drifts a lot easier and unleash the real potential of the new generation of physics.
 
-It as well comes with a manual gearbox with clutch, steering wheel support with force feedback, and a drift camera. Plenty of deep-detailed adjustment options in the menu to fit your personal style.
+It as well comes with a manual gearbox with clutch, steering wheel support with force feedback, and a drift camera. Plenty of deep-detailed adjustment options in the menu to fit your personal style. In other words everything a Real Driver is missing in the Vanilla game.
 
 Steering Wheel gets it's own handling model to make the car feel more under control while still staying very near to vanilla.
 
@@ -17,10 +17,11 @@ Steering Wheel gets it's own handling model to make the car feel more under cont
 - Real Driver's Physics with adjustable grip, steering lock, caster and yaw correction
 - Change drivetrains to FWD, RWD or AWD
 - Manual transmission with clutch, clutch kick, neutral and reverse
-- Tachometer with gear, RPM and speed in km/h or mph
 - Steering wheels, pedals, shifters and handbrakes, with force feedback, numbered devices and buttons for turn signals, roof, repair and more
 - Drift chase camera and dynamic first person look
+- Adjust Final Drive and Gear Ratios
 - Ride height, track width, wheel width, wheel spacers and camber, where the car has such parts
+- Tachometer with gear, RPM and speed in km/h or mph
 - Tire squeal volume, tire marks and steering wheel animation
 - Multiple Input Devices recognized, switch between Controller/Keyboard or Wheel mid-play. Auto detects your last device and turns the other one off.
 
@@ -62,6 +63,14 @@ No Home key and no Kerosene? Start the game once, close it, open `RealDriversMod
 
 You can change these in the menu under Keybindings. Wheels, pedals, shifters and handbrakes are assigned under FFB Wheel Settings, Wheel Bindings. A panel there lists your connected devices with their numbers. Start force feedback at 20% and hold the wheel. Keep your thumbs out of the spokes.
 
+## Changing the gears
+
+1. Get into a car, open the menu and go to **Car Specific Setup > Drivetrain**.
+2. **Final Drive** changes all gears together. Higher values pull harder, lower values make the gears longer.
+3. **Gear Ratios** lists every gear of the car. Select one and hold Left or Right to change it.
+4. Watch the chart beside the menu. Gray is the original gear, orange is the selected gear, and the small diamond is your car right now. The speeds are calculated at maximum RPM without air drag.
+5. Press **R** to go back to the original value of the selected row.
+
 `README.txt` in the zip explains every setting.
 
 ## Updating
@@ -78,13 +87,14 @@ Delete `RealDriversMod.asi` and, if you like, `RealDriversMod.ini`. Vehicle part
 
 ## What it saves
 
-- `RealDriversMod.ini`: your settings, keys, wheel bindings, and the drivetrain layout by car model and in-game license plate.
+- `RealDriversMod.ini`: your settings, keys, wheel bindings, and the drivetrain layout, final drive and gear ratios by car model and in-game license plate.
 - Status lines in `ViceHook.log`, like other plugins.
 - The mod does not go online and collects no personal data.
 
 ## Known limits
 
-- Cars with a CVT or only one forward gear do not support the manual transmission.
+- Cars with a CVT or only one forward gear do not support the manual transmission or changed gear ratios.
+- Each gear always stays shorter than the next one. The menu refuses a step that breaks this.
 - With an older ViceHook the menu has no blur, and the mod does not notice an open phone. Close the menu before you use the phone.
 
 ## Reporting a problem
