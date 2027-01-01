@@ -2,6 +2,38 @@
 
 Newest version first.
 
+## 0.30.8
+
+- New in Wheel Bindings: D-Pad as Controller. The D-pad of the wheel does the same as on a controller. Turn it off to assign it freely
+- Manual Mode of the wheel is now called Manual / Automatic and is on the first page of Wheel Bindings
+
+## 0.30.7
+
+- New in Wheel Bindings: Nitro Boost (Car Functions) and Open Map (Camera, HUD and Radio)
+
+## 0.30.6
+
+- Drift Chase Cam: the right stick and the mouse turn the camera more slowly, closer to the game's own camera
+- New: Look Sensitivity in Camera / Drift Chase Cam, from 10 to 400%
+
+## 0.30.5
+
+- Fixed: the front wheels could jump to a smaller steering angle for a single frame
+
+## 0.30.4
+
+- Drivetrain Layout: with AWD, the game's traction control and wheel speed now include all four wheels of a car that drives only one axle from the factory
+- Drivetrain Layout stays active after a repair or a change of tires
+- The menu says when Drivetrain Layout does not work because the vehicle does not have four wheels
+
+## 0.30.3
+
+- Keybindings: Manual Mode of the controller can be cleared with Delete, so that D-pad Down only does what the game uses it for
+
+## 0.30.2
+
+- Fixed: a car with front wheel drive from the factory did not move after a change to RWD, and a rear wheel drive car not after a change to FWD
+
 ## 0.30.1
 
 - While you use the phone and cannot shift by hand, the automatic drives. The manual gear returns when the phone is closed
