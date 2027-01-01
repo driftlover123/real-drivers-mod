@@ -2,6 +2,11 @@
 
 Newest version first.
 
+## 0.30.9
+
+- Fixed in WingVIn: the tachometer was missing, and the keys for shifting and for the menu did not work
+- The source code of the mod is now in the `source` folder of the repository
+
 ## 0.30.8
 
 - New in Wheel Bindings: D-Pad as Controller. The D-pad of the wheel does the same as on a controller. Turn it off to assign it freely
